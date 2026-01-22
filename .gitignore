@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+target/
+dist/
+
+# Anchor
+.anchor/
+
+# IDE
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test artifacts
+test-ledger/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.local
